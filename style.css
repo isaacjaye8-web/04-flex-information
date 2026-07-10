@@ -1,0 +1,33 @@
+.container {
+    width: 956px;
+}
+
+h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.items {
+    display: flex;
+    gap: 52px;
+}
+
+.each, img {
+    width: 200px;
+}
+
+img {
+    height: 100px;
+}
+
+.text {
+    display: flex;
+    flex-wrap: wrap;
+}
